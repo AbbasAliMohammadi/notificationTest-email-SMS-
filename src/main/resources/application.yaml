@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: notification
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username:
+    password:
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+twilio:
+  account-sid: 
+  auth-token: 
+  from-number: 
+
+server:
+  port: 8080
